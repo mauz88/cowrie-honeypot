@@ -1,0 +1,52 @@
+[
+  {
+    "eventid": "cowrie.session.connect",
+    "src_ip": "109.144.139.253",
+    "src_port": 55693,
+    "dst_ip": "172.31.32.173",
+    "dst_port": 2222,
+    "session": "7bcec145ad23",
+    "protocol": "ssh",
+    "message": "New connection: 109.144.139.253:55693 (172.31.32.173:2222) [session: 7bcec145ad23]",
+    "sensor": "ip-172-31-32-173.ec2.internal",
+    "timestamp": "2025-08-07T15:10:31.513423Z"
+  },
+  {
+    "eventid": "cowrie.client.version",
+    "version": "SSH-2.0-OpenSSH_10.0",
+    "message": "Remote SSH version: SSH-2.0-OpenSSH_10.0",
+    "sensor": "ip-172-31-32-173.ec2.internal",
+    "timestamp": "2025-08-07T15:10:31.523717Z",
+    "src_ip": "109.144.139.253",
+    "session": "7bcec145ad23"
+  },
+  {
+    "eventid": "cowrie.client.kex",
+    "hassh": "eeca2460550b9ded084ecf2f70a75356",
+    "message": "SSH client hassh fingerprint: eeca2460550b9ded084ecf2f70a75356",
+    "sensor": "ip-172-31-32-173.ec2.internal",
+    "timestamp": "2025-08-07T15:10:31.626035Z",
+    "src_ip": "109.144.139.253",
+    "session": "7bcec145ad23"
+  },
+  {
+    "eventid": "cowrie.login.failed",
+    "username": "fakeuser",
+    "password": "123",
+    "message": "login attempt [fakeuser/123] failed",
+    "sensor": "ip-172-31-32-173.ec2.internal",
+    "timestamp": "2025-08-07T15:12:30.250762Z",
+    "src_ip": "109.144.139.253",
+    "session": "7bcec145ad23"
+  },
+  {
+    "eventid": "cowrie.session.closed",
+    "duration": "120.0",
+    "message": "Connection lost after 120.0 seconds",
+    "sensor": "ip-172-31-32-173.ec2.internal",
+    "timestamp": "2025-08-07T15:12:31.516046Z",
+    "src_ip": "109.144.139.253",
+    "session": "7bcec145ad23"
+  }
+]
+
